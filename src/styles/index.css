@@ -1,0 +1,12 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Slick Carousel Custom Styles */
+.slick-dots li button:before {
+  color: #0284c7 !important;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #0284c7 !important;
+}

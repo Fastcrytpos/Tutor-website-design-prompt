@@ -1,0 +1,47 @@
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+node_modules/
+dist/
+.env
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build / output
+dist/
+build/
+.next/
+out/
+public/uploads/
+coverage/
+.cache/
+.parcel-cache/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Python (if present)
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+env/
+ENV/
+
+# Logs and databases
+logs/
+*.log
+*.sqlite3
+*.db
